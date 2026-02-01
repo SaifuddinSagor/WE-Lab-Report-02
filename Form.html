@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrimonial BioData Form</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdf2f2;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .form-card {
+            background: #fff;
+            width: 100%;
+            max-width: 700px;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-top: 5px solid #c2185b;
+        }
+
+        h1 {
+            text-align: center;
+            color: #c2185b;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .section-title {
+            background: #fce4ec;
+            color: #c2185b;
+            padding: 8px 15px;
+            font-weight: bold;
+            margin: 25px 0 15px 0;
+            border-radius: 4px;
+            font-size: 18px;
+        }
+
+        .row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .input-group {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: #444;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="number"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        .radio-container, .checkbox-container {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            padding: 10px 0;
+        }
+
+        .radio-item, .checkbox-item {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .radio-item input, .checkbox-item input {
+            margin-right: 7px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: #c2185b;
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: #880e4f;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-card">
+    <h1>BioData for Marriage</h1>
+    <form>
+        
+        <div class="section-title">Personal Information</div>
+        <div class="row">
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter Full Name">
+            </div>
+            <div class="input-group">
+                <label>Date of Birth</label>
+                <input type="date">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <label>Gender</label>
+                <div class="radio-container">
+                    <label class="radio-item"><input type="radio" name="gender" value="Male"> Male</label>
+                    <label class="radio-item"><input type="radio" name="gender" value="Female"> Female</label>
+                </div>
+            </div>
+            <div class="input-group">
+                <label>Blood Group</label>
+                <select>
+                    <option value="">Select Group</option>
+                    <option>A+</option><option>A-</option>
+                    <option>B+</option><option>B-</option>
+                    <option>O+</option><option>O-</option>
+                    <option>AB+</option><option>AB-</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <label>Height (e.g. 5' 6")</label>
+                <input type="text" placeholder="Feet & Inches">
+            </div>
+            <div class="input-group">
+                <label>Religion</label>
+                <input type="text" placeholder="Islam / Hindu / Others">
+            </div>
+        </div>
+
+        <div class="section-title">Marital Status</div>
+        <div class="radio-container">
+            <label class="radio-item"><input type="radio" name="m_status" value="Never Married"> Never Married</label>
+            <label class="radio-item"><input type="radio" name="m_status" value="Widow"> Widow</label>
+            <label class="radio-item"><input type="radio" name="m_status" value="Divorced"> Divorced</label>
+            <label class="radio-item"><input type="radio" name="m_status" value="Married"> Married</label>
+        </div>
+
+        <div class="section-title">Education & Career</div>
+        <div class="row">
+            <div class="input-group">
+                <label>Highest Qualification</label>
+                <input type="text" placeholder="B.Sc / MBA / MBBS etc.">
+            </div>
+            <div class="input-group">
+                <label>Occupation</label>
+                <input type="text" placeholder="Job Title / Business">
+            </div>
+        </div>
+        <div class="row">
+            <div class="input-group">
+                <label>Annual Income</label>
+                <select>
+                    <option value="">Select Range</option>
+                    <option>Under 5 Lakh</option>
+                    <option>5 Lakh - 10 Lakh</option>
+                    <option>10 Lakh - 20 Lakh</option>
+                    <option>20 Lakh+</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="section-title">Family Details</div>
+        <div class="row">
+            <div class="input-group">
+                <label>Father's Name</label>
+                <input type="text" placeholder="Name">
+            </div>
+            <div class="input-group">
+                <label>Father's Occupation</label>
+                <input type="text" placeholder="Occupation">
+            </div>
+        </div>
+        <div class="row">
+            <div class="input-group">
+                <label>Mother's Name</label>
+                <input type="text" placeholder="Name">
+            </div>
+            <div class="input-group">
+                <label>Mother's Occupation</label>
+                <input type="text" placeholder="Occupation">
+            </div>
+        </div>
+
+        <div class="section-title">Hobbies & Lifestyle</div>
+        <label>Select Hobbies</label>
+        <div class="checkbox-container">
+            <label class="checkbox-item"><input type="checkbox" value="Reading"> Reading</label>
+            <label class="checkbox-item"><input type="checkbox" value="Travel"> Traveling</label>
+            <label class="checkbox-item"><input type="checkbox" value="Cooking"> Cooking</label>
+            <label class="checkbox-item"><input type="checkbox" value="Music"> Music</label>
+            <label class="checkbox-item"><input type="checkbox" value="Sports"> Sports</label>
+        </div>
+
+        <div class="section-title">Contact Information</div>
+        <div class="row">
+            <div class="input-group">
+                <label>Mobile Number</label>
+                <input type="text" placeholder="+8801xxxxxxxxx">
+            </div>
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="example@mail.com">
+            </div>
+        </div>
+        <div class="input-group">
+            <label>Full Address</label>
+            <textarea rows="3" placeholder="Permanent & Present Address"></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Generate BioData</button>
+
+    </form>
+</div>
+
+</body>
+</html>
